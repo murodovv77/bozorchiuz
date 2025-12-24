@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header input {
+    padding: 10px;
+    width: 250px;
+  }
+  
+  .dashboard {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+  }
+  
+  .box {
+    background: white;
+    padding: 15px;
+    flex: 1;
+    text-align: center;
+    border-radius: 8px;
+  }
+  
+  .warning {
+    background: #ffe5e5;
+    color: #b30000;
+  }
+  
+  .card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+  
+  .card input {
+    padding: 8px;
+    margin: 5px;
+    width: 22%;
+  }
+  
+  button {
+    padding: 8px 12px;
+    margin: 3px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .save {
+    background: #007bff;
+    color: white;
+  }
+  
+  .sell {
+    background: #28a745;
+    color: white;
+  }
+  
+  .edit {
+    background: #ffc107;
+  }
+  
+  .delete {
+    background: #dc3545;
+    color: white;
+  }
+  
+  .low {
+    color: red;
+    font-weight: bold;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+  }
+  
